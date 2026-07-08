@@ -1,6 +1,6 @@
-# JAPFA QCSHARP Mobile - Modular Monorepo
+# Skybase Enterprise - Modular Monorepo
 
-> **Production-ready Flutter offline-first mobile application** for Agro Farm Management System (QCSHARP) built with **Clean Architecture**, **Riverpod**, and **Material Design 3**.
+> **Production-ready Flutter offline-first mobile application** for Enterprise System built with **Clean Architecture**, **Riverpod**, and **Melos**.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.35.0+-blue.svg)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.9.0+-blue.svg)](https://dart.dev)
@@ -8,36 +8,26 @@
 
 ## 🏗️ Architecture
 
-This project uses a **modular monorepo architecture** with **23 packages** organized by responsibility:
+This project uses a **modular monorepo architecture** organized by responsibility:
 
 ```
-app-mobile-qcsharp/
-├── apps/qcsharp_mobile/              # Main application (1)
-├── packages/
-│   ├── features/                  # Feature modules (8)
+mobile-flutter/
+├── apps/                          # Main application
+├── modules/
+│   ├── features/                  # Feature modules (5)
 │   │   ├── auth_module
 │   │   ├── home_module
-│   │   ├── profile_module
-│   │   ├── graph_module
-│   │   ├── input_data_module
-│   │   ├── lab_request_module
-│   │   ├── pond_module
-│   │   └── cultivation_calculator_module
-│   ├── core/                      # Core infrastructure (6)
-│   │   ├── core_auth
-│   │   ├── core_data
-│   │   ├── core_di
-│   │   ├── core_foundation
-│   │   ├── core_notifications
-│   │   └── core_scheduler
-│   ├── shared/                    # Shared resources (4)
-│   │   ├── resources
-│   │   ├── app_config
-│   │   ├── app_locale
-│   │   └── master_data
-│   ├── design_system/             # UI components (1)
-│   └── utilities/                 # Utilities (2)
+│   │   ├── notification_module
+│   │   ├── offline_module
+│   │   └── profile_module
+│   ├── domain/                    # Domain Layer (Entities & Use Cases)
+│   ├── data/                      # Data Layer (Repository implementations)
+│   ├── master_data/               # Shared master data
+│   └── utilities/                 # Utilities & Shared (5)
 │       ├── app_routes
+│       ├── commons
+│       ├── design_system
+│       ├── resources
 │       └── third_parties
 └── docs/                          # Documentation
 ```
@@ -46,37 +36,41 @@ app-mobile-qcsharp/
 
 ```mermaid
 graph TD
-    App[apps/qcsharp_mobile]
+    App[Apps]
     Features[Feature Modules]
-    Core[Core Packages]
-    Shared[Shared Resources]
+    Domain[Domain Layer]
+    Data[Data Layer]
+    MasterData[Master Data]
     Design[Design System]
     Utils[Utilities]
     
     App --> Features
-    App --> Core
-    App --> Shared
+    App --> Domain
+    App --> Data
+    App --> MasterData
     App --> Design
     App --> Utils
     
-    Features --> Core
-    Features --> Shared
+    Features --> Domain
+    Features --> Data
+    Features --> MasterData
     Features --> Design
     Features --> Utils
     
-    Design --> Shared
-    Design --> Core
-    Design --> Utils
+    Data --> Domain
+    Data --> Utils
     
-    Core --> Utils
-    Shared --> Utils
+    Domain --> Utils
+    
+    MasterData --> Utils
+    Design --> Utils
 ```
 
 ## 🚀 Quick Start
 
 ### Prerequisites
 
-- Flutter SDK >=3.35.0
+- Flutter SDK >=3.41.7
 - Dart SDK >=3.9.0
 - [FVM](https://fvm.app) (recommended)
 - [Melos](https://melos.invertase.dev) 7.x
@@ -86,7 +80,6 @@ graph TD
 ```bash
 # 1. Clone repository
 git clone <repository-url>
-cd app-mobile-qcsharp
 
 # 2. Bootstrap workspace (installs dependencies for all packages)
 melos bootstrap
@@ -95,54 +88,8 @@ melos bootstrap
 melos run generate
 
 # 4. Run the app
-cd apps/qcsharp_mobile
+cd apps
 fvm flutter run --flavor dev -t lib/main_dev.dart
-```
-
-## 📦 Workspace Commands
-
-### Melos Scripts
-
-```bash
-# Bootstrap workspace
-melos bootstrap
-
-# Run analysis on all packages
-melos run analyze
-
-# Run tests on all packages
-melos run test
-
-# Generate code for all packages
-melos run generate
-
-# Clean all packages
-melos run clean
-
-# Format code
-melos run format
-
-# Check dependency rules
-melos run check:deps
-
-# Generate dependency graph
-melos run graph
-```
-
-### Building
-
-```bash
-# Navigate to app directory
-cd apps/qcsharp_mobile
-
-# Build APK (staging)
-fvm flutter build apk --flavor staging -t lib/main_staging.dart
-
-# Build APK (production)
-fvm flutter build apk --flavor prod -t lib/main_prod.dart
-
-# Build iOS (production)
-fvm flutter build ios --flavor prod -t lib/main_prod.dart
 ```
 
 ## 🎯 Key Features
@@ -159,7 +106,7 @@ fvm flutter build ios --flavor prod -t lib/main_prod.dart
 ### Technical Features
 
 - ✅ **Offline-First**: 100% functional offline with automatic sync
-- ✅ **Modular Architecture**: 23 independent packages with clear boundaries
+- ✅ **Modular Architecture**: independent packages with clear boundaries
 - ✅ **Clean Architecture**: Separation of concerns across all features
 - ✅ **Material Design 3**: Modern UI with Material You design system
 - ✅ **Type-Safe DI**: Riverpod with code generation
@@ -234,7 +181,7 @@ fvm flutter build ios --flavor prod -t lib/main_prod.dart
 melos run test
 
 # Run tests for specific package
-cd packages/features/auth_module
+cd modules/features/auth_module
 flutter test
 
 # Run tests with coverage
@@ -266,10 +213,10 @@ See [Package Template Guide](docs/flutter_modular_migration/PACKAGE_TEMPLATE_GUI
 
 ## 📊 Project Stats
 
-- **Total Packages**: 23
-- **Feature Modules**: 8
-- **Core Packages**: 6
-- **Shared Packages**: 4
+- **Total Packages**: 14
+- **Feature Modules**: 5
+- **Core Packages**: 3
+- **Utility Packages**: 5
 - **Lines of Code**: ~50,000+
 - **Test Coverage**: TBD
 
@@ -287,4 +234,4 @@ See [Package Template Guide](docs/flutter_modular_migration/PACKAGE_TEMPLATE_GUI
 
 ---
 
-**Built with ❤️ for JAPFA Aquaculture Farmers**
+**Built with ❤️ for SKYBASE Enterprise**
