@@ -1,0 +1,68 @@
+{
+  "common": {
+    "loading": "Memuat...",
+    "error": "Error",
+    "success": "Berhasil",
+    "retry": "Coba Lagi",
+    "noData": "Tidak ada data",
+    "version": "Versi $version"
+  },
+  "sync": {
+    "syncTitle": "Sinkronisasi Master Data",
+    "syncSuccess": "Semua data master telah berhasil disinkronisasi.",
+    "syncing": "Mensinkronkan...",
+    "syncAlreadyRunning": "Proses sinkronisasi telah berjalan"
+  },
+  "validation": {
+    "required": "$field wajib diisi",
+    "maxLength": "Maksimal $maxLength karakter",
+    "minLength": "Minimal $minLength karakter",
+    "emailInvalid": "Format email tidak valid",
+    "fieldInvalid": "Input tidak valid"
+  },
+  "buttons": {
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Hapus",
+    "confirm": "Konfirmasi",
+    "close": "Tutup",
+    "continue": "Lanjutkan"
+  },
+  "settings": {
+    "language": "Bahasa",
+    "selectLanguage": "Pilih Bahasa",
+    "changeLanguage": "Ubah Bahasa"
+  },
+  "auth": {
+    "logout": "Keluar",
+    "loggingOut": "Keluar...",
+    "logoutFailed": "Gagal keluar: $error",
+    "logoutConfirmTitle": "Keluar",
+    "logoutConfirmMessage": "Apakah anda yakin ingin keluar ?"
+  },
+  "navigation": {
+    "home": "Beranda",
+    "graph": "Grafik",
+    "inputData": "Input Data",
+    "pond": "Kolam",
+    "profile": "Profil"
+  },
+  "profile": {
+    "title": "Profil",
+    "placeholder": "Layar ini akan diimplementasikan berdasarkan desain Figma.",
+    "databaseViewer": {
+      "button": "Database Viewer"
+    },
+    "syncData": "Sinkronisasi Data",
+    "lastSynced": "Terakhir disinkronisasi: $date",
+    "algaeContainer": "Wadah Algae",
+    "syncConfirmTitle": "Sinkronisasi Data $label",
+    "syncConfirmMessage": "Terdapat data offline dari [$label] App yang belum disinkronisasi. Data offline yang belum disinkronisasi akan hilang."
+  },
+  "selectUnit": {
+    "confirmationTitle": "Konfirmasi",
+    "confirmationSubtitle": "Apa Anda yakin untuk mengganti Unit ?\nAnda harus melakukan sinkronisasi master data kembali setelah mengganti Unit.",
+    "currentUnit": "Unit Saat Ini",
+    "selectUnitFirst": "Silahkan pilih unit terlebih dahulu"
+  }
+}

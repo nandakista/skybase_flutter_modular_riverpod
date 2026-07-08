@@ -1,0 +1,37 @@
+{
+  "screenTitle": "Data Offline",
+  "feed": {
+    "title": "Tebar Pakan",
+    "deleteSuccess": "Berhasil menghapus data pakan",
+    "pushSuccess": "Berhasil mengirimkan data Pakan ke Server",
+    "loadError": "Gagal memuat data pakan. Mohon lakukan sinkronisasi master data kembali.",
+    "emptyTitle": "Tidak ada Data Offline",
+    "emptySubtitle": "Data tebar pakan yang disimpan secara offline akan ditampilkan di sini.",
+    "deleteConfirmTitle": "Konfirmasi Hapus",
+    "deleteConfirmMessage": "Apakah Anda yakin ingin menghapus data tebar pakan ini?",
+    "qty": "Qty: ",
+    "note": "Catatan: "
+  },
+  "temperature": {
+    "title": "Suhu Air",
+    "deleteSuccess": "Berhasil menghapus data suhu",
+    "pushSuccess": "Berhasil mengirimkan data Temperature ke Server",
+    "loadError": "Gagal memuat data suhu. Mohon lakukan sinkronisasi master data kembali.",
+    "emptyTitle": "Tidak ada Data Offline",
+    "emptySubtitle": "Data catat suhu air yang disimpan secara offline akan ditampilkan di sini.",
+    "deleteConfirmTitle": "Konfirmasi Hapus",
+    "deleteConfirmMessage": "Apakah Anda yakin ingin menghapus data catat suhu air ini?",
+    "temp": "Suhu: "
+  },
+  "sync": {
+    "button": "Sync",
+    "buttonWithCount": "Sync ($count)",
+    "buttonFeed": "Sync Tebar Pakan",
+    "buttonFeedWithCount": "Sync Tebar Pakan ($count)",
+    "buttonTemp": "Sync Catat Suhu",
+    "buttonTempWithCount": "Sync Catat Suhu ($count)",
+    "confirmationTitle": "Konfirmasi",
+    "confirmationFeedSubtitle": "Apakah Anda yakin ingin mengirimkan data tebar pakan ke server ?",
+    "confirmationTempSubtitle": "Apakah Anda yakin ingin mengirimkan data catat suhu ke server ?"
+  }
+}

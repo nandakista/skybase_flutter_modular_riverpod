@@ -1,0 +1,17 @@
+{
+  "appName": "QCSHARP Mobile",
+  "auth": {
+    "sessionExpired": {
+      "title": "Session Expired",
+      "message": "Your session has expired. Please log in again to continue.",
+      "button": "OK, Got It"
+    }
+  },
+  "scheduler": {
+    "backOnline": "Back Online"
+  },
+  "selectApp": {
+    "selectLoginType": "Please select application",
+    "selectLoginTypeDescription": "Please select application to change"
+  }
+}

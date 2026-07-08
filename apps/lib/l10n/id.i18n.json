@@ -1,0 +1,17 @@
+{
+  "appName": "QCSHARP Mobile",
+  "auth": {
+    "sessionExpired": {
+      "title": "Sesi Berakhir",
+      "message": "Sesi Anda telah berakhir. Silakan login kembali untuk melanjutkan.",
+      "button": "OK, Mengerti"
+    }
+  },
+  "scheduler": {
+    "backOnline": "Kembali Online"
+  },
+  "selectApp": {
+    "selectLoginType": "Pilih aplikasi",
+    "selectLoginTypeDescription": "Silahkan pilih untuk merubah aplikasi"
+  }
+}

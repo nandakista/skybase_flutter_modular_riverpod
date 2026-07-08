@@ -1,0 +1,40 @@
+name: design_system
+description: Design System - UI components, theme, and design tokens for the mobile application
+version: 0.1.0
+publish_to: none
+
+# Required for Dart pub workspace (Melos 7.x)
+resolution: workspace
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  app:
+    path: ../../../apps
+  data:
+    path: ../../data
+  domain:
+    path: ../../domain
+
+  app_routes:
+    path: ../app_routes
+  resources:
+    path: ../resources
+  commons:
+    path: ../commons
+  third_parties:
+    path: ../third_parties
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.10.0
+  riverpod_generator: ^3.0.3
+  freezed: ^3.2.3
+  slang_build_runner: ^4.11.0
+  very_good_analysis: ^6.0.0

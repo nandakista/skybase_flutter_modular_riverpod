@@ -1,0 +1,11 @@
+{
+  "screenTitle": "Notifications",
+  "empty": {
+    "title": "No Notifications",
+    "subtitle": "You don't have any notifications yet."
+  },
+  "error": {
+    "title": "Failed to load notifications",
+    "retry": "Try Again"
+  }
+}

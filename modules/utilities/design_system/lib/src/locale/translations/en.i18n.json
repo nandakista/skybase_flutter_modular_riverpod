@@ -1,0 +1,109 @@
+{
+  "emptyState": {
+    "emptyTitle": "Empty data",
+    "emptySubTitle": "Sorry, the data you requested is empty",
+    "reload": "Refresh"
+  },
+  "errorState": {
+    "errorTitle": "Something Went Wrong!",
+    "retry": "Retry",
+    "tapToRetry": "Tap to retry",
+    "crashErrorMessage": "Sorry, the page you requested is not accessible at this time. Try again in a moment."
+  },
+  "form": {
+    "errorRequired": "Field cannot be empty!"
+  },
+  "bottomMenu": {
+    "home": "Home",
+    "notification": "Notification",
+    "offline": "Offline",
+    "profile": "Profile"
+  },
+  "scheduler": {
+    "monitor": {
+      "title": "Unsynced Data ($count)",
+      "emptyStateTitle": "All Caught Up!",
+      "emptyStateMessage": "No pending scheduled tasks found.",
+      "errorTitle": "Error loading tasks",
+      "retryButton": "Try Again",
+      "deleteConfirmTitle": "Delete Data?",
+      "deleteConfirmMessage": "This action cannot be undone.",
+      "deleteConfirmButton": "Yes, Delete",
+      "deleteCancelButton": "Cancel",
+      "backOnlineMessage": "Back Online",
+      "category": "Category",
+      "dataType": "Data Type",
+      "syncButton": "Sync",
+      "lastSyncAttempt": "Last Sync: $date",
+      "errorDialogTitle": "Sync Failed",
+      "errorDialogButton": "Got it",
+      "errorDialogMessage": "Please check your internet connection and try again.",
+      "globalSyncError": "Failed to Sync. Check your connection and try again.",
+      "retryAction": "Try Again",
+      "disconnectedManualSyncMessage": "Connection lost, don't forget to sync your data when online on Offline Menu",
+      "disconnectedAutoSyncMessage": "Connection lost, but don't worry your data will be synced when online.",
+      "disconnectedMessageWithDate": "Connection lost, last update on $date.",
+      "forceSyncAllConfirmTitle": "Sync All Data?",
+      "forceSyncAllConfirmMessage": "This action will retry synchronizing all unsynced data. Make sure your internet connection is stable. Continue?",
+      "forceSyncAllConfirmButton": "Yes, Sync All",
+      "syncAllButton": "Sync All",
+      "forceSyncAllCancelButton": "Cancel"
+    },
+    "taskCategories": {
+      "unknown": "Unknown"
+    },
+    "taskTypes": {
+      "unknown": "Unknown"
+    },
+    "sync": {
+      "syncing": "Synchronizing Files ($completed/$total)",
+      "completed": "Sync Successful"
+    }
+  },
+  "connectionBanner": {
+    "connected": "Back online! Don't forget to synchronize your offline data.",
+    "disconnected": "Connection lost, data will be saved to device.",
+    "offlineMode": "Offline Mode, data will be saved to device."
+  },
+  "permission": {
+    "warning": "Need Permission",
+    "storage": "This app need your storage permission",
+    "camera": "This app need your camera permission",
+    "galleryPhoto": "This app need your gallery and photo permission",
+    "openSetting": "Open Setting",
+    "severalPermission": "This app need your several permission"
+  },
+  "dialog": {
+    "failed": "Failed",
+    "success": "Success",
+    "warning": "Warning",
+    "yes": "Yes",
+    "no": "No",
+    "tryAgain": "Try Again",
+    "ok": "OK"
+  },
+  "button": {
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "tryAgain": "Try Again",
+    "back": "Back"
+  },
+  "media": {
+    "camera": "Camera",
+    "gallery": "Gallery",
+    "document": "Document",
+    "mediaUnsupported": "Media unsupported!"
+  },
+  "scanner": {
+    "title": "Scanner",
+    "permissionMessage": "The application needs camera permission to run the scanner",
+    "errorOccurred": "Something went wrong",
+    "errorMessage": "Something went wrong, Message: $message",
+    "cameraPermissionRequired": "App requires camera permission",
+    "masterData": {
+      "unsync": "Please resynchronize Master Data first",
+      "operationError": "Failed to operate database. Ensure the app version is up to date and resynchronize Master Data again."
+    }
+  }
+}

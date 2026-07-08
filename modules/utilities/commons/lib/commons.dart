@@ -1,0 +1,77 @@
+/// Core foundation infrastructure for the QCSHARP Mobile application.
+///
+/// This package provides utilities, error handling, logging, configuration,
+/// and connectivity monitoring used across the application.
+library commons;
+
+// ============================================================================
+// CONFIGURATION
+// ============================================================================
+export 'src/config/app_config.dart';
+export 'src/config/app_constants.dart';
+export 'src/config/app_flavors.dart';
+export 'src/config/app_orientation.dart';
+export 'src/config/app_info.dart';
+// ============================================================================
+// CONNECTIVITY
+// ============================================================================
+export 'src/connectivity/connectivity_models.dart';
+export 'src/connectivity/connectivity_service.dart';
+// ============================================================================
+// ENUMERATION
+// ============================================================================
+export 'src/enumeration/otp_enumeration.dart';
+// ============================================================================
+// ERROR HANDLING
+// ============================================================================
+// Failures
+export 'src/error/failures.dart';
+export 'src/error/master_data_error_localize_mixin.dart';
+// ============================================================================
+// LOGGING
+// ============================================================================
+export 'src/logging/log_levels.dart';
+export 'src/logging/logger.dart';
+// ============================================================================
+// HELPERS
+// ============================================================================
+export 'src/helpers/bottom_sheet_helper.dart';
+export 'src/helpers/debouncer.dart';
+export 'src/helpers/device_info_helper.dart';
+export 'src/helpers/dialog_helper.dart';
+export 'src/helpers/file_picker/file_picker_helper.dart';
+export 'src/helpers/image_picker/image_compression_helper.dart';
+export 'src/helpers/image_picker/image_picker_helper.dart';
+export 'src/helpers/image_picker/sky_crop_config.dart';
+export 'src/helpers/in_app_update_helper.dart';
+export 'src/helpers/last_updated_helper.dart';
+export 'src/helpers/media_helper.dart';
+export 'src/helpers/mock_helper.dart';
+export 'src/helpers/parse_helper.dart';
+export 'src/helpers/random_helper.dart';
+export 'src/helpers/snackbar_helper.dart';
+// ============================================================================
+// VALIDATORS
+// ============================================================================
+export 'src/validators/input_validators.dart';
+// ============================================================================
+// EXTENSIONS
+// ============================================================================
+export 'src/extensions/build_context_extensions.dart';
+export 'src/extensions/datetime_extensions.dart';
+export 'src/extensions/either_extensions.dart';
+export 'src/extensions/form_data_extensions.dart';
+export 'src/extensions/form_state_extension.dart';
+export 'src/extensions/num_extensions.dart';
+export 'src/extensions/query_param_extensions.dart';
+export 'src/extensions/screen_type_extensions.dart';
+export 'src/extensions/size_extensions.dart';
+export 'src/extensions/string_extensions.dart';
+export 'src/extensions/list_extensions.dart';
+export 'src/extensions/map_extensions.dart';
+export 'src/extensions/async_value_extensions.dart';
+// ============================================================================
+// FORMATTERS
+// ============================================================================
+export 'src/formatters/thousand_input_formatter.dart';
+export 'src/formatters/decimal_input_formatter.dart';

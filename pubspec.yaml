@@ -1,0 +1,215 @@
+name: skybase_mobile_enterprise
+description: >
+  Flutter offline-first app with Riverpod + Hooks,
+  Clean Architecture, and Material Design 3
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+# ------------------------------------------------------------
+# MELOS WORKSPACE CONFIGURATION
+# ------------------------------------------------------------
+melos:
+  name: qcsharp_mobile_workspace
+
+  # Root hanya sebagai workspace, bukan package
+  useRootAsPackage: false
+
+  ide:
+    intellij:
+      enabled: true
+
+  command:
+    bootstrap:
+      # Flutter TIDAK aman paralel
+      runPubGetInParallel: false
+
+  scripts:
+    # --------------------------------------------------------
+    # ANALYZE
+    # --------------------------------------------------------
+    analyze:
+      run: melos exec -c 1 -- flutter analyze --fatal-infos
+      description: Run static analysis on all Flutter packages
+      packageFilters:
+        flutter: true
+
+    # --------------------------------------------------------
+    # TEST
+    # --------------------------------------------------------
+    test:
+      run: melos exec -c 1 -- flutter test
+      description: Run tests on all Flutter packages
+      packageFilters:
+        flutter: true
+        dirExists:
+          - test
+
+    # --------------------------------------------------------
+    # CODE GENERATION (build_runner)
+    # --------------------------------------------------------
+    generate:
+      run: melos exec -c 1 -- flutter pub run build_runner build --delete-conflicting-outputs
+      description: Run build_runner code generation
+      packageFilters:
+        flutter: true
+        dependsOn:
+          - build_runner
+
+    # Generate locale files for all feature modules with Slang
+    generate:locale:
+      run: melos exec -c 1 -- dart run slang
+      description: Generate locale/translation files for all feature modules using Slang
+      packageFilters:
+        flutter: true
+        dirExists:
+          - lib/src/locale/translations
+
+    # Optional: watch mode
+    generate:watch:
+      run: melos exec -c 1 -- flutter pub run build_runner watch --delete-conflicting-outputs
+      description: Run build_runner in watch mode
+      packageFilters:
+        flutter: true
+        dependsOn:
+          - build_runner
+
+    # --------------------------------------------------------
+    # CLEAN
+    # --------------------------------------------------------
+    clean:
+      run: melos exec -c 1 -- flutter clean
+      description: Clean all Flutter packages
+      packageFilters:
+        flutter: true
+
+    # --------------------------------------------------------
+    # FORMAT
+    # --------------------------------------------------------
+    format:
+      run: dart format --set-exit-if-changed .
+      description: Check Dart code formatting
+
+    format:fix:
+      run: dart format .
+      description: Fix Dart code formatting
+
+    # --------------------------------------------------------
+    # CUSTOM TOOLS
+    # --------------------------------------------------------
+    check:deps:
+      run: dart run tools/check_dependencies.dart
+      description: Verify dependency rules between packages
+
+    graph:
+      run: dart run tools/generate_dependency_graph.dart
+      description: Generate dependency graph visualization
+
+    # --------------------------------------------------------
+    # BUILD SCRIPTS (APK/IPA)
+    # --------------------------------------------------------
+    build:apk:dev:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_apk.sh dev
+      description: Build Android APK for development flavor
+
+    build:apk:staging:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_apk.sh staging
+      description: Build Android APK for staging flavor
+
+    build:apk:prod:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_apk.sh prod
+      description: Build Android APK for production flavor
+
+    build:apk:all:
+      run: melos run build:apk:dev && melos run build:apk:staging && melos run build:apk:prod
+      description: Build Android APK for all flavors
+
+    build:ipa:dev:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_ipa_adhoc.sh dev
+      description: Build iOS IPA for development flavor
+
+    build:ipa:staging:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_ipa_adhoc.sh staging
+      description: Build iOS IPA for staging flavor
+
+    build:ipa:prod:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_ipa_adhoc.sh prod
+      description: Build iOS IPA for production flavor
+
+    build:ipa:all:
+      run: melos run build:ipa:dev && melos run build:ipa:staging && melos run build:ipa:prod
+      description: Build iOS IPA for all flavors
+
+    build:all:
+      run: melos run build:apk:all && melos run build:ipa:all
+      description: Build both APK and IPA for all flavors
+
+    build:aab:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_aab.sh prod
+      description: Build Android AAB for production flavor with obfuscating
+
+    build:aab:obfuscate:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_aab.sh prod --obfuscate
+      description: Build Android AAB for production flavor
+
+    build:ios:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_ios.sh prod
+      description: Build iOS IPA for production flavor
+
+    build:ios:obfuscate:
+      run: melos exec -c 1 --scope="app" -- sh build_pub_ios.sh prod --obfuscate
+      description: Build iOS IPA for production flavor
+
+# ------------------------------------------------------------
+# DART PUB WORKSPACE PACKAGES
+# ------------------------------------------------------------
+workspace:
+  # Apps
+  - apps
+
+  # Utilities
+  - modules/utilities/third_parties
+  - modules/utilities/app_routes
+  - modules/utilities/design_system
+  - modules/utilities/commons
+  - modules/utilities/resources
+
+  # Domain
+  - modules/domain
+
+  # Data
+  - modules/data
+
+  # Master Data
+  - modules/master_data
+
+  # Features
+  - modules/features/auth_module
+  - modules/features/home_module
+  - modules/features/profile_module
+  - modules/features/notification_module
+  - modules/features/offline_module
+
+# ------------------------------------------------------------
+# DEV DEPENDENCIES (ROOT ONLY)
+# ------------------------------------------------------------
+dev_dependencies:
+  melos: ^7.3.0
+
+# ------------------------------------------------------------
+# DEPENDENCY OVERRIDES (GLOBAL - WAJIB UNTUK MONOREPO)
+# ------------------------------------------------------------
+# Flutter 3.35.3 memerlukan versi baru untuk kompatibilitas:
+# - analyzer 9.x (bukan 7.x)
+# - frontend_server_client 4.x (bukan 3.x)
+# - build_runner 2.10.x (bukan 2.4.x)
+# - source_gen 4.1.1+ untuk kompatibilitas analyzer 9
+dependency_overrides:
+  analyzer: ^8.0.0
+  frontend_server_client: ^4.0.0
+  build_runner: ^2.10.0
+  dart_style: ^3.1.3
+  custom_lint_visitor: ^1.0.0+8.4.0

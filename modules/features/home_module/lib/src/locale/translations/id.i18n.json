@@ -1,0 +1,32 @@
+{
+  "validation": {
+    "required": "$field wajib diisi",
+    "maxLength": "Maksimal $maxLength karakter",
+    "minLength": "Minimal $minLength karakter",
+    "emailInvalid": "Format email tidak valid",
+    "fieldInvalid": "Input tidak valid"
+  },
+  "buttons": {
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Hapus",
+    "confirm": "Konfirmasi",
+    "close": "Tutup"
+  },
+  "common": {
+    "loading": "Memuat...",
+    "error": "Error",
+    "success": "Berhasil",
+    "retry": "Coba Lagi",
+    "noData": "Tidak ada data",
+    "version": "Versi $version"
+  },
+  "title": "Daftar Tipe Brand",
+  "greeting": "Selamat Datang, ",
+  "connection": {
+    "switchSuccess": "Berhasil mengganti ke mode $mode",
+    "online": "Online",
+    "offline": "Offline",
+    "syncConfirmMessage": "Terdapat data offline yang belum disinkronisasi. Mohon sinkronisasi offline data terlebih dahulu."
+  }
+}

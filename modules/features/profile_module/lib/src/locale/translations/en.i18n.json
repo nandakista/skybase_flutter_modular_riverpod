@@ -1,0 +1,68 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "retry": "Retry",
+    "noData": "No data available",
+    "version": "Version $version"
+  },
+  "sync": {
+    "syncTitle": "Sync Master Data",
+    "syncSuccess": "Successfully sync all master data.",
+    "syncing": "Syncing...",
+    "syncAlreadyRunning": "Sync process is already running"
+  },
+  "validation": {
+    "required": "$field is required",
+    "maxLength": "Maximum $maxLength characters",
+    "minLength": "Minimum $minLength characters",
+    "emailInvalid": "Invalid email format",
+    "fieldInvalid": "Invalid input"
+  },
+  "buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close",
+    "continue": "Continue"
+  },
+  "settings": {
+    "language": "Language",
+    "selectLanguage": "Select Language",
+    "changeLanguage": "Change Language"
+  },
+  "auth": {
+    "logout": "Logout",
+    "loggingOut": "Logging out...",
+    "logoutFailed": "Logout failed: $error",
+    "logoutConfirmTitle": "Logout",
+    "logoutConfirmMessage": "Are you sure you want to logout?"
+  },
+  "navigation": {
+    "home": "Home",
+    "graph": "Graph",
+    "inputData": "Input Data",
+    "pond": "Pond",
+    "profile": "Profile"
+  },
+  "profile": {
+    "title": "Profile",
+    "placeholder": "This screen will be implemented based on Figma design.",
+    "databaseViewer": {
+      "button": "Database Viewer"
+    },
+    "syncData": "Sync Data",
+    "lastSynced": "Last synced: $date",
+    "algaeContainer": "Algae Container",
+    "syncConfirmTitle": "Data Synchronization $label",
+    "syncConfirmMessage": "There is unsynced offline data from [$label] App. Unsynced offline data will be lost."
+  },
+  "selectUnit": {
+    "confirmationTitle": "Confirmation",
+    "confirmationSubtitle": "Are you sure want to change Unit ?\nYou need to sync master data again after change Unit.",
+    "currentUnit": "Current Unit",
+    "selectUnitFirst": "Please select unit first"
+  }
+}

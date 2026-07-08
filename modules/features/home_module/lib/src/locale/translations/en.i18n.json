@@ -1,0 +1,32 @@
+{
+  "validation": {
+    "required": "$field is required",
+    "maxLength": "Maximum $maxLength characters",
+    "minLength": "Minimum $minLength characters",
+    "emailInvalid": "Invalid email format",
+    "fieldInvalid": "Invalid input"
+  },
+  "buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "retry": "Retry",
+    "noData": "No data available",
+    "version": "Version $version"
+  },
+  "title": "Brand Type List",
+  "greeting": "Welcome, ",
+  "connection": {
+    "switchSuccess": "Successfully switched to $mode mode",
+    "online": "Online",
+    "offline": "Offline",
+    "syncConfirmMessage": "There is unsynced offline data from App. Please sync your offline data first."
+  }
+}

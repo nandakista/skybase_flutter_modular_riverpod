@@ -1,0 +1,72 @@
+{
+  "validation": {
+    "termsNotAccepted": "Please accept the terms and conditions",
+    "fieldsEmpty": "Please fill in all fields",
+    "usernameAndPasswordRequired": "Username and password are required",
+    "usernameRequired": "Username are required",
+    "passwordRequired": "Password are required",
+    "invalidEmailFormat": "Invalid email format",
+    "loginFailed": "Login failed",
+    "passwordMinLength": "Password must be at least 8 characters",
+    "passwordsDoNotMatch": "Passwords do not match",
+    "otpRequired": "Please enter the verification code",
+    "otpInvalid": "Invalid verification code"
+  },
+  "buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close",
+    "next": "Next",
+    "continue": "Continue",
+    "back": "Back",
+    "submit": "Submit",
+    "resend": "Resend"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "retry": "Retry",
+    "noData": "No data available",
+    "logout": "Logout",
+    "loggingOut": "Logging out...",
+    "logoutFailed": "Logout failed: $error",
+    "version": "Version"
+  },
+  "login": {
+    "labelUsername": "Username",
+    "labelPassword": "Password",
+    "hintUsername": "Enter username",
+    "hintPassword": "Enter password",
+    "buttonLogin": "Login",
+    "otpConfirmation": "OTP will be sent to $account"
+  },
+  "otp": {
+    "otpVerification": "OTP Verification",
+    "verifyOtp": "Verify OTP",
+    "otpHasBeenSentTo": "OTP code has been sent to ",
+    "didntGetOtp": "Didn't received the OTP code yet?",
+    "sendCodeIn": "Didn't received the OTP code? Send in ",
+    "sendCode": "Send OTP",
+    "otpResend": "Resend",
+    "otpResendSuccess": "Resending OTP code",
+    "otpResendFailed": "Failed resend OTP: $error",
+    "otpTitle": "Verification",
+    "otpSubtitle": "Enter the verification code sent to",
+    "buttonLogin": "Login",
+    "enterOtp": "Enter OTP Code"
+  },
+  "onboarding": {
+    "title1": "Monitor Shrimp Growth, Team Performance at Your Fingertips",
+    "title2": "Digital Way, Easy Things",
+    "title3": "One Data, Pond Tracking, Increased Team Performance",
+    "description1": "Manage sales and monitor stock easily and quickly.",
+    "description2": "Access growth data and cultivation recommendations",
+    "description3": "Using Data and Analytics You Can Grow Your Business",
+    "skip": "Skip",
+    "next": "Next",
+    "getStarted": "Get Started"
+  }
+}

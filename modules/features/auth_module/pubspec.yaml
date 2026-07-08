@@ -1,0 +1,51 @@
+name: auth_module
+description: Authentication module for QCSHARP Mobile application
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  # Flutter SDK
+  flutter:
+    sdk: flutter
+
+  # Core modules
+  app:
+    path: ../../../apps
+  domain:
+    path: ../../domain
+  data:
+    path: ../../data
+  home_module:
+    path: ../../features/home_module
+
+  # Core packages
+  resources:
+    path: ../../utilities/resources
+  commons:
+    path: ../../utilities/commons
+  third_parties:
+    path: ../../utilities/third_parties
+  app_routes:
+    path: ../../utilities/app_routes
+  design_system:
+    path: ../../utilities/design_system
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Code generation
+  build_runner: ^2.10.0
+  freezed: ^3.2.3
+  riverpod_generator: ^3.0.3
+  slang_build_runner: ^4.11.0
+  
+  # Linting
+  flutter_lints: ^3.0.0
+
+# Ensure package uses workspace resolution
+resolution: workspace

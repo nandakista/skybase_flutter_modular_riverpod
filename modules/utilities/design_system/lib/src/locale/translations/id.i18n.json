@@ -1,0 +1,109 @@
+{
+  "emptyState": {
+    "emptyTitle": "Tidak ada data",
+    "emptySubTitle": "Tidak ada data yang dapat ditampilkan",
+    "reload": "Refresh"
+  },
+  "errorState": {
+    "errorTitle": "Terjadi Kesalahan!",
+    "retry": "Coba Lagi",
+    "tapToRetry": "Tap untuk coba lagi",
+    "crashErrorMessage": "Mohon maaf, halaman yang Anda minta tidak dapat diakses saat ini. Coba lagi dalam beberapa saat."
+  },
+  "form": {
+    "errorRequired": "Kolom tidak boleh kosong!"
+  },
+  "bottomMenu": {
+    "home": "Beranda",
+    "notification": "Notifikasi",
+    "offline": "Offline",
+    "profile": "Profil"
+  },
+  "scheduler": {
+    "monitor": {
+      "title": "Data Belum Tersinkron ($count)",
+      "emptyStateTitle": "All Caught Up!",
+      "emptyStateMessage": "No pending scheduled tasks found.",
+      "errorTitle": "Error loading tasks",
+      "retryButton": "Coba Lagi",
+      "deleteConfirmTitle": "Hapus Data?",
+      "deleteConfirmMessage": "Tindakan ini tidak dapat dibatalkan.",
+      "deleteConfirmButton": "Ya, Hapus",
+      "deleteCancelButton": "Batal",
+      "backOnlineMessage": "Kembali Online",
+      "category": "Kategori",
+      "dataType": "Tipe Data",
+      "syncButton": "Sinkron",
+      "lastSyncAttempt": "Terakhir Sinkron: $date",
+      "errorDialogTitle": "Gagal Sinkronisasi",
+      "errorDialogButton": "Mengerti",
+      "errorDialogMessage": "Periksa koneksi internet Anda dan coba lagi.",
+      "globalSyncError": "Gagal Melakukan Sinkron. Cek koneksi Kamu dan coba lagi.",
+      "retryAction": "Coba Lagi",
+      "disconnectedManualSyncMessage": "Koneksi terputus, jangan lupa lakukan sinkronisasi data saat online pada Menu Offline.",
+      "disconnectedAutoSyncMessage": "Koneksi terputus, tapi jangan takut data Kamu akan tersinkron saat online.",
+      "disconnectedMessageWithDate": "Koneksi terputus, pembaruan terakhir pada tanggal $date.",
+      "forceSyncAllConfirmTitle": "Sinkronkan Semua Data?",
+      "forceSyncAllConfirmMessage": "Tindakan ini akan mencoba menyinkronkan ulang semua data yang belum tersinkron. Pastikan koneksi internet Anda stabil. Lanjutkan?",
+      "forceSyncAllConfirmButton": "Ya, Sinkronkan Semua",
+      "syncAllButton": "Sinkronkan Semua",
+      "forceSyncAllCancelButton": "Batal"
+    },
+    "taskCategories": {
+      "unknown": "Tidak Diketahui"
+    },
+    "taskTypes": {
+      "unknown": "Tidak Diketahui"
+    },
+    "sync": {
+      "syncing": "Sinkronkan Data ($completed/$total)",
+      "completed": "Sinkron Berhasil"
+    }
+  },
+  "connectionBanner": {
+    "connected": "Kembali online! Jangan lupa untuk mensinkronkan data offline Kamu.",
+    "disconnected": "Koneksi terputus, penambahan data akan tersimpan di perangkat Kamu.",
+    "offlineMode": "Mode Offline, penambahan data akan tersimpan di perangkat Kamu."
+  },
+  "permission": {
+    "warning": "Izin diperlukan",
+    "storage": "Izinkan aplikasi mengakses penyimpanan",
+    "camera": "Izinkan aplikasi mengakses kamera",
+    "galleryPhoto": "Izinkan aplikasi mengakses galeri dan foto",
+    "openSetting": "Buka Pengaturan",
+    "severalPermission": "Aplikasi membutuhkan beberapa izin"
+  },
+  "dialog": {
+    "failed": "Gagal",
+    "success": "Berhasil",
+    "warning": "Pemberitahuan",
+    "yes": "Ya",
+    "no": "Tidak",
+    "tryAgain": "Coba Lagi",
+    "ok": "OK"
+  },
+  "button": {
+    "cancel": "Batal",
+    "confirm": "Konfirmasi",
+    "close": "Tutup",
+    "tryAgain": "Coba Lagi",
+    "back": "Kembali"
+  },
+  "media": {
+    "camera": "Kamera",
+    "gallery": "Galeri",
+    "document": "Dokumen",
+    "mediaUnsupported": "Media tidak didukung!"
+  },
+  "scanner": {
+    "title": "Scanner",
+    "permissionMessage": "Aplikasi membutuhkan izin kamera untuk menjalankan scanner",
+    "errorOccurred": "Terjadi Kesalahan",
+    "errorMessage": "Terjadi kesalahan, Pesan: $message",
+    "cameraPermissionRequired": "Aplikasi membutuhkan izin kamera",
+    "masterData": {
+      "unsync": "Mohon lakukan sinkronisasi Master Data terlebih dahulu",
+      "operationError": "Gagal mengoperasikan database. Pastikan versi aplikasi sudah terbaru dan lakukan sinkronisasi Master Data kembali."
+    }
+  }
+}

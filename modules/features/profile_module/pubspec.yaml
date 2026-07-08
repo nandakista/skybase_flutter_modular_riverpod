@@ -1,0 +1,47 @@
+name: profile_module
+description: Profile module for QCSHARP Mobile app
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core packages
+  resources:
+    path: ../../utilities/resources
+  commons:
+    path: ../../utilities/commons
+  design_system:
+    path: ../../utilities/design_system
+  third_parties:
+    path: ../../utilities/third_parties
+
+  app:
+    path: ../../../apps
+  domain:
+    path: ../../domain
+  data:
+    path: ../../data
+  master_data:
+    path: ../../master_data
+  offline_module:
+    path: ../offline_module
+
+dev_dependencies:
+  build_runner: ^2.10.0
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  slang_build_runner: ^4.11.0
+  riverpod_generator: ^3.0.3
+
+flutter:
+  uses-material-design: true
+
+# Melos workspace resolution
+resolution: workspace

@@ -1,0 +1,11 @@
+{
+  "screenTitle": "Notifikasi",
+  "empty": {
+    "title": "Tidak Ada Notifikasi",
+    "subtitle": "Anda belum memiliki notifikasi saat ini."
+  },
+  "error": {
+    "title": "Gagal memuat notifikasi",
+    "retry": "Coba Lagi"
+  }
+}

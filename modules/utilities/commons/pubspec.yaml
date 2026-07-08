@@ -1,0 +1,28 @@
+name: commons
+description: Shared resources and utilities for the QCSHARP Mobile application. Provides utilities, error handling, logging, configuration, and connectivity.
+version: 0.1.0
+publish_to: none
+
+# Required for Dart pub workspace (Melos 7.x)
+resolution: workspace
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  third_parties:
+    path: ../third_parties
+  design_system:
+    path: ../design_system
+  app_routes:
+    path: ../app_routes
+  resources:
+    path: ../resources
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^6.0.0

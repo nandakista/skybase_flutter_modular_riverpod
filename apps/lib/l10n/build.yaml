@@ -1,0 +1,14 @@
+targets:
+  $default:
+    builders:
+      slang_build_runner:
+        enabled: true
+        options:
+          base_locale: en
+          fallback_strategy: base_locale
+          input_directory: lib/l10n
+          output_directory: lib/l10n
+          translation_overrides: true
+          flutter_integration: true
+          namespaces: false
+

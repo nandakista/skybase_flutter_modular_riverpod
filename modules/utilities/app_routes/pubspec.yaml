@@ -1,0 +1,44 @@
+name: app_routes
+description: Centralized route path registry for cross-feature navigation
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  app:
+    path: ../../../apps
+  data:
+    path: ../../data
+  auth_module:
+    path: ../../features/auth_module
+  profile_module:
+    path: ../../features/profile_module
+  home_module:
+    path: ../../features/home_module
+  notification_module:
+    path: ../../features/notification_module
+  offline_module:
+    path: ../../features/offline_module
+  master_data:
+    path: ../../master_data
+  third_parties:
+    path: ../third_parties
+  design_system:
+    path: ../design_system
+  commons:
+    path: ../commons
+  resources:
+    path: ../resources
+
+  riverpod_annotation: ^3.0.3
+dev_dependencies:
+  flutter_lints: ^3.0.2
+  build_runner: ^2.10.5
+  riverpod_generator: ^3.0.3

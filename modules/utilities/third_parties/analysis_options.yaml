@@ -1,0 +1,17 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  exclude:
+    - '**/*.g.dart'
+    - '**/*.freezed.dart'
+  
+  errors:
+    # This is a pure re-export package, so unused imports are expected
+    unused_import: ignore
+    # Riverpod exports some internal elements that we need to re-export
+    invalid_export_of_internal_element: ignore
+
+linter:
+  rules:
+    # Allow unsorted dependencies in facade package
+    sort_pub_dependencies: false

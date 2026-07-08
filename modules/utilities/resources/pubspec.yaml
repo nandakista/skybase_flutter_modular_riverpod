@@ -1,0 +1,70 @@
+name: resources
+description: Shared asset package for application - fonts, icons, images, and mock data
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+  flutter: ">=3.35.0"
+
+resolution: workspace
+
+dependencies:
+  cupertino_icons: ^1.0.6
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.3
+  vector_graphics: ^1.1.11+1
+
+dev_dependencies:
+  # Asset code generation
+  build_runner: ^2.10.0
+  flutter_gen_runner: ^5.4.0
+
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
+  # Assets
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/icons/outline/
+    - assets/icons/solid/
+    - assets/icons/general/
+    - assets/jsons/mock_data/master_data/
+
+  # Fonts
+  fonts:
+    - family: Open Sans
+      fonts:
+        - asset: assets/fonts/OpenSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/OpenSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/OpenSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/OpenSans-Bold.ttf
+          weight: 700
+
+# flutter_gen configuration
+flutter_gen:
+  output: lib/gen/
+  line_length: 80
+  
+  integrations:
+    flutter_svg: true
+  
+  assets:
+    enabled: true
+    outputs:
+      package_parameter_enabled: true
+      style: dot-delimiter
+  
+  fonts:
+    enabled: true
+  
+  colors:
+    enabled: false

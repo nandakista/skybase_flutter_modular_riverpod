@@ -1,0 +1,49 @@
+name: offline_module
+description: Offline module for the application
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core modules
+  app:
+    path: ../../../apps
+  data:
+    path: ../../data
+  domain:
+    path: ../../domain
+  
+  # Core packages
+  resources:
+    path: ../../utilities/resources
+  commons:
+    path: ../../utilities/commons
+  design_system:
+    path: ../../utilities/design_system
+  app_routes:
+    path: ../../utilities/app_routes
+  
+  # Third-party facade
+  third_parties:
+    path: ../../utilities/third_parties
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  build_runner: ^2.10.0
+  freezed: ^3.2.3
+  riverpod_generator: ^3.0.3
+  flutter_lints: ^3.0.0
+  slang_build_runner: ^4.11.0
+
+flutter:
+  uses-material-design: true
+
+resolution: workspace

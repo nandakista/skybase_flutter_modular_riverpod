@@ -1,0 +1,88 @@
+name: app
+description: Skybase Enterprise Mobile Application
+publish_to: "none"
+
+version: 1.0.0-alpha.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Feature Modules
+  auth_module:
+    path: ../modules/features/auth_module
+  home_module:
+    path: ../modules/features/home_module
+  profile_module:
+    path: ../modules/features/profile_module
+  offline_module:
+    path: ../modules/features/offline_module
+  notification_module:
+    path: ../modules/features/notification_module
+
+  # Core Packages
+  commons:
+    path: ../modules/utilities/commons
+  resources:
+    path: ../modules/utilities/resources
+  data:
+    path: ../modules/data
+  domain:
+    path: ../modules/domain
+
+  # Utilities
+  design_system:
+    path: ../modules/utilities/design_system
+  third_parties:
+    path: ../modules/utilities/third_parties
+  app_routes:
+    path: ../modules/utilities/app_routes
+    
+  flutter_native_splash: ^2.4.7
+
+  # App-specific dependencies (not suitable for third_parties)
+  workmanager: ^0.9.0+3
+  # workmanager:
+  #  git:
+  #    url: https://github.com/fluttercommunity/flutter_workmanager.git
+  #    path: workmanager
+  #    ref: main
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+  # Code Generation
+  build_runner: ^2.10.0
+  drift_dev: ^2.14.0
+  freezed: ^3.2.3
+  json_serializable: ^6.8.0
+  riverpod_generator: ^3.0.3
+  slang_build_runner: ^4.11.0
+
+  # Linting
+  flutter_lints: ^3.0.0
+  very_good_analysis: ^6.0.0
+  riverpod_lint: ^3.0.3
+
+  # Testing
+  mocktail: ^1.0.4
+  test: ^1.26.2
+
+  # App Configuration Tools
+  flutter_launcher_icons: ^0.14.4
+  change_app_package_name: ^1.5.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+resolution: workspace

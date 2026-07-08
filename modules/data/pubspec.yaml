@@ -1,0 +1,37 @@
+name: data
+description: Data layer infrastructure - database, network, storage, repository implementations
+version: 1.0.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  app:
+    path: ../../apps
+  domain:
+    path: ../domain
+
+  # Core foundation (for AppConfig, AppLogger, etc.)
+  resources:
+    path: ../utilities/resources
+  commons:
+    path: ../utilities/commons
+  third_parties:
+    path: ../utilities/third_parties
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.10.0
+  drift_dev: ^2.14.0
+  freezed: ^3.2.3
+  freezed_annotation: ^3.1.0
+  json_serializable: ^6.9.5
+  riverpod_generator: ^3.0.3
+  very_good_analysis: ^6.0.0

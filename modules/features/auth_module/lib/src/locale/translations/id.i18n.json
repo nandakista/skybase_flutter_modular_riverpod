@@ -1,0 +1,72 @@
+{
+  "validation": {
+    "termsNotAccepted": "Mohon setujui syarat dan ketentuan",
+    "fieldsEmpty": "Mohon isi semua kolom",
+    "usernameAndPasswordRequired": "Username dan kata sandi wajib diisi",
+    "usernameRequired": "Username wajib diisi",
+    "passwordRequired": "Kata sandi wajib diisi",
+    "invalidEmailFormat": "Format email tidak valid",
+    "loginFailed": "Login gagal",
+    "passwordMinLength": "Kata sandi minimal 8 karakter",
+    "passwordsDoNotMatch": "Kata sandi tidak cocok",
+    "otpRequired": "Mohon masukkan kode verifikasi",
+    "otpInvalid": "Kode verifikasi tidak valid"
+  },
+  "buttons": {
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Hapus",
+    "confirm": "Konfirmasi",
+    "close": "Tutup",
+    "next": "Berikutnya",
+    "continue": "Lanjutkan",
+    "back": "Kembali",
+    "submit": "Kirim",
+    "resend": "Kirim Ulang"
+  },
+  "common": {
+    "loading": "Memuat...",
+    "error": "Kesalahan",
+    "success": "Berhasil",
+    "retry": "Coba Lagi",
+    "noData": "Data tidak tersedia",
+    "logout": "Keluar",
+    "loggingOut": "Sedang keluar...",
+    "logoutFailed": "Gagal keluar: $error",
+    "version": "Versi"
+  },
+  "login": {
+    "labelUsername": "Username",
+    "labelPassword": "Kata Sandi",
+    "hintUsername": "Masukkan username",
+    "hintPassword": "Masukkan kata sandi",
+    "buttonLogin": "Masuk",
+    "otpConfirmation": "OTP akan dikirimkan ke $account"
+  },
+  "otp": {
+    "otpVerification": "Verifikasi OTP",
+    "verifyOtp": "Verifikasi OTP",
+    "otpHasBeenSentTo": "Kode OTP telah dikirimkan ke ",
+    "didntGetOtp": "Belum menerima kode OTP?",
+    "sendCodeIn": "Belum menerima kode OTP? Kirim dalam ",
+    "sendCode": "Kirim OTP",
+    "otpResend": "Kirim Ulang",
+    "otpResendSuccess": "Mengirim ulang kode OTP",
+    "otpResendFailed": "Gagal mengirim ulang OTP: $error",
+    "otpTitle": "Verifikasi",
+    "otpSubtitle": "Masukkan kode verifikasi yang dikirim ke",
+    "buttonLogin": "Masuk",
+    "enterOtp": "Masukkan Kode OTP"
+  },
+  "onboarding": {
+    "title1": "Kelola Farm Kamu.\nLebih Praktis, Lebih Akurat.",
+    "title2": "Sinyal Hilang, Data Tetap Aman.",
+    "title3": "Semua Data Terhubung,\nKendali Penuh di Tanganm",
+    "description1": "Dengan Skybase, kamu bisa mengelola farm, kolam, dan juga komoditas secara efisien.",
+    "description2": "Jangan biarkan koneksi buruk mengganggu kerja. Catat secara offline, dan data akan tersimpan di saat kembali online.",
+    "description3": "Dari aplikasi lapangan ke dashboard Skybase secara real-time. Pantau perkembangan kolam tanpa menunggu laporan manual.",
+    "skip": "Lewati",
+    "next": "Selanjutnya",
+    "getStarted": "Mulai"
+  }
+}
