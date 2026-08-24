@@ -30,10 +30,10 @@ part of 'auto_logout_notifier.dart';
 /// 7. Router auto-redirects to login (via auth state change)
 ///
 /// **Usage**:
-/// In `app.dart`, initialize the controller on app startup:
+/// In `app.dart`, initialize the notifier on app startup:
 /// ```dart
 /// useEffect(() {
-///   ref.read(autoLogoutNotifierProvider);
+///   ref.read(autoLogoutProvider);
 ///   return null;
 /// }, []);
 /// ```
@@ -63,10 +63,10 @@ const autoLogoutProvider = AutoLogoutNotifierProvider._();
 /// 7. Router auto-redirects to login (via auth state change)
 ///
 /// **Usage**:
-/// In `app.dart`, initialize the controller on app startup:
+/// In `app.dart`, initialize the notifier on app startup:
 /// ```dart
 /// useEffect(() {
-///   ref.read(autoLogoutNotifierProvider);
+///   ref.read(autoLogoutProvider);
 ///   return null;
 /// }, []);
 /// ```
@@ -94,10 +94,10 @@ final class AutoLogoutNotifierProvider
   /// 7. Router auto-redirects to login (via auth state change)
   ///
   /// **Usage**:
-  /// In `app.dart`, initialize the controller on app startup:
+  /// In `app.dart`, initialize the notifier on app startup:
   /// ```dart
   /// useEffect(() {
-  ///   ref.read(autoLogoutNotifierProvider);
+  ///   ref.read(autoLogoutProvider);
   ///   return null;
   /// }, []);
   /// ```
@@ -129,7 +129,7 @@ final class AutoLogoutNotifierProvider
 }
 
 String _$autoLogoutNotifierHash() =>
-    r'dfb1569002bd04afc59b28da780116afcd902e39';
+    r'9bfd2bc2dc1db45a5f601ce5a2bee78bc6bee7e2';
 
 /// Notifier for handling automatic logout when session expires.
 ///
@@ -153,10 +153,10 @@ String _$autoLogoutNotifierHash() =>
 /// 7. Router auto-redirects to login (via auth state change)
 ///
 /// **Usage**:
-/// In `app.dart`, initialize the controller on app startup:
+/// In `app.dart`, initialize the notifier on app startup:
 /// ```dart
 /// useEffect(() {
-///   ref.read(autoLogoutNotifierProvider);
+///   ref.read(autoLogoutProvider);
 ///   return null;
 /// }, []);
 /// ```

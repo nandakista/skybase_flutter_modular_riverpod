@@ -68,7 +68,7 @@ final class GlobalLocaleProvider
   }
 }
 
-String _$globalLocaleHash() => r'd3fb9af5d30ae49ee7a12bde714832ba90d1c1f3';
+String _$globalLocaleHash() => r'c9e81da03d5b1f5bb324c4fa5cf7f1486c09a2c8';
 
 /// Global locale provider that coordinates locale changes across all modules.
 ///

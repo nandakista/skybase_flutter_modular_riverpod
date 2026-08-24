@@ -18,6 +18,10 @@ part 'home_module_resolver.g.dart';
 /// ```
 @Riverpod(keepAlive: true)
 class HomeModuleResolver extends _$HomeModuleResolver {
+  // Forces notification after deferred translations are loaded.
+  // AppLocale may remain the same even though its translations have changed.
+  bool _forceNotify = false;
+
   @override
   AppLocale build() {
     _initializeLocale();
@@ -25,13 +29,31 @@ class HomeModuleResolver extends _$HomeModuleResolver {
     return LocaleSettings.currentLocale;
   }
 
-  /// Initialize locale from global provider on first build
+  @override
+  bool updateShouldNotify(AppLocale previous, AppLocale next) {
+    // Force notification once after the initial deferred translation load,
+    // because the AppLocale value may remain unchanged while its translations
+    // have been loaded or updated.
+    if (_forceNotify) {
+      _forceNotify = false;
+      return true;
+    }
+    return previous != next;
+  }
+
+  /// Initialize locale from global provider on first build.
+  ///
+  /// The locale translation is loaded asynchronously because the module uses
+  /// deferred translations. Once loading completes, [_forceNotify] ensures
+  /// listeners are notified even when the AppLocale value remains unchanged.
   Future<void> _initializeLocale() async {
     final globalLocale = ref.read(globalLocaleProvider);
     final localeCode = globalLocale.languageCode;
 
     // Await deferred library load
     await LocaleSettings.setLocaleRaw(localeCode);
+    if (!ref.mounted) return;
+    _forceNotify = true;
     state = LocaleSettings.currentLocale;
   }
 
@@ -42,6 +64,7 @@ class HomeModuleResolver extends _$HomeModuleResolver {
 
       // Await deferred library load
       await LocaleSettings.setLocaleRaw(localeCode);
+      if (!ref.mounted) return;
       state = LocaleSettings.currentLocale;
     });
   }

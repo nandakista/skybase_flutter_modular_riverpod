@@ -33,7 +33,7 @@ class GlobalLocale extends _$GlobalLocale {
     }
 
     // Return default locale immediately (Indonesian)
-    return LocaleTranslationOption.id;
+    return LocaleTranslationOption.en;
   }
 
   Future<void> _initPrefsAsync() async {
@@ -47,10 +47,12 @@ class GlobalLocale extends _$GlobalLocale {
         // Update state with saved locale if it exists
         final locale = LocaleTranslationOption.values.firstWhere(
           (l) => l.languageCode == savedLocale,
-          orElse: () => LocaleTranslationOption.id,
+          orElse: () => LocaleTranslationOption.en,
         );
 
-        state = locale;
+        if (ref.mounted) {
+          state = locale;
+        }
       }
     } catch (e, stackTrace) {
       AppLogger.error(
